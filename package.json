@@ -1,0 +1,35 @@
+{
+	"name": "hono-with-inertia",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"typecheck": "tsc --build",
+		"format": "biome format --write .",
+		"lint": "biome lint .",
+		"lint:fix": "biome lint --write .",
+		"check": "biome check .",
+		"check:fix": "biome check --write ."
+	},
+	"dependencies": {
+		"@hono/inertia": "^0.2.0",
+		"@hono/zod-validator": "^0.7.6",
+		"@inertiajs/react": "^3.0.3",
+		"hono": "^4.12.16",
+		"react": "^19.2.5",
+		"react-dom": "^19.2.5",
+		"zod": "^4.4.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.13",
+		"@hono/vite-dev-server": "^0.25.3",
+		"@tailwindcss/vite": "^4.2.4",
+		"@types/bun": "latest",
+		"@types/react": "^19.2.14",
+		"@types/react-dom": "^19.2.3",
+		"@vitejs/plugin-react-swc": "^4.3.0",
+		"tailwindcss": "^4.2.4",
+		"vite": "^8.0.10",
+		"vite-ssr-components": "^0.6.1"
+	}
+}
